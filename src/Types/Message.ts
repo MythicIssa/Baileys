@@ -346,6 +346,14 @@ export type MessageGenerationOptionsFromContent = MiscMessageGenerationOptions &
 	userJid: string
 }
 
+export type ChatThemeColorOptions = {
+        backgroundLightArgb?: number
+        backgroundDarkArgb?: number
+        colorLight?: string
+        colorDark?: string
+        isDoodleEnabled?: boolean
+}
+
 export type WAMediaUploadFunction = (
 	encFilePath: string,
 	opts: { fileEncSha256B64: string; mediaType: MediaType; timeoutMs?: number }
